@@ -1,0 +1,18 @@
+[package]
+name = "commkit-diagnostics"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Protocol-independent diagnostic message I/O and exchange timing"
+repository = "https://github.com/commkit-rs/commkit-diagnostics"
+readme = "README.md"
+authors = ["Nick Daria <contact@nickdaria.com>"]
+categories = ["embedded", "no-std", "network-programming"]
+keywords = ["diagnostics", "embedded", "networking", "no-std", "protocol"]
+
+[dependencies]
+commkit = { path = "../commkit", version = "0.1.0" }
+
+[dev-dependencies]
+commkit-iso-15765-2 = { path = "../commkit-iso-15765-2" }
+commkit-can = { path = "../commkit-can" }
