@@ -1,7 +1,7 @@
 use commkit::{Instant, Transport};
-use commkit_can::{CanFrame, CanId};
-use commkit_diagnostics::{DiagnosticChannel, TransportChannel, TransportChannelError};
-use commkit_iso_15765_2::{IsoTpError, IsoTpTransport};
+use commkit_link_can::{CanFrame, CanId};
+use commkit_diag::{DiagnosticChannel, TransportChannel, TransportChannelError};
+use commkit_tp_iso_15765_2::{IsoTpError, IsoTpTransport};
 fn at(t: u64) -> Instant {
     Instant::from_ticks(t)
 }
