@@ -2,8 +2,7 @@
 
 mod channel;
 mod exchange;
-mod transport;
 
 pub use channel::{DiagnosticChannel, Received};
+pub use commkit::{TransportChannel, TransportChannelError};
 pub use exchange::{Deadline, ExchangeError, ExchangeOutcome};
-pub use transport::{TransportChannel, TransportChannelError};
