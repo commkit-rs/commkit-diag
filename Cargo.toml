@@ -12,7 +12,3 @@ keywords = ["diagnostics", "embedded", "networking", "no-std", "protocol"]
 
 [dependencies]
 commkit = { path = "../commkit", version = "0.1.0" }
-
-[dev-dependencies]
-commkit-tp-iso-15765-2 = { path = "../commkit-tp-iso-15765-2" }
-commkit-link-can = { path = "../commkit-link-can" }

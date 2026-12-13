@@ -14,23 +14,6 @@ name = "commkit-diag"
 version = "0.1.0"
 dependencies = [
  "commkit",
- "commkit-link-can",
- "commkit-tp-iso-15765-2",
-]
-
-[[package]]
-name = "commkit-link-can"
-version = "0.1.0"
-dependencies = [
- "commkit",
-]
-
-[[package]]
-name = "commkit-tp-iso-15765-2"
-version = "0.1.0"
-dependencies = [
- "commkit",
- "commkit-link-can",
 ]
 
 [[package]]
