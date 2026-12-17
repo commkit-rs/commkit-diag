@@ -1,6 +1,6 @@
 [package]
 name = "commkit-diag"
-version = "0.2.1"
+version = "0.3.0"
 edition = "2024"
 license = "MIT"
 description = "Protocol-independent diagnostic message I/O and exchange timing"
@@ -11,4 +11,4 @@ categories = ["embedded", "no-std", "network-programming"]
 keywords = ["diagnostics", "embedded", "networking", "no-std", "protocol"]
 
 [dependencies]
-commkit = { path = "../commkit", version = "0.2.0" }
+commkit = { path = "../commkit", version = "0.3.0" }
